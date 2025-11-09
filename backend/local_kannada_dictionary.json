@@ -1,0 +1,14 @@
+{
+    "ಬೋಂಡಾ": {
+        "food": "bonda/fritters/pakoda",
+        "drink": "tender coconut"
+    },
+    "ತೆಂಗಿನಕಾಯಿ": {
+        "drink": "tender coconut",
+        "food": "coconut"
+    },
+    "ಬೋಂಡ": {
+        "food": "bonda/fritters/pakoda",
+        "drink": "tender coconut"
+    }
+}
